@@ -5,7 +5,7 @@
 
 * [FFXV Recommended Mods](Recommended-FFXV-Mods)  
 * [FFXV Tools](FFXV-Tools)  
-* [FFXV Game File List by Elisa](https://docs.google.com/spreadsheets/d/1awWx3Xsks2y543UyIt133ywsEph8b2_KJ_Cmq6AFMiM/edit#gid=0)  
+* [FFXV Community Game File List](https://docs.google.com/spreadsheets/d/14OUErkRIWGragsoyNqqEqY1msUdhJoKPNx-q2UNK_a8/edit#gid=0)  
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
 * [FFXV Ultimate Map by Impatient Traveler](https://sta.sh/0i9yuw96yo4)  
 * [Forspoken Model File List by Impatient Traveler](https://docs.google.com/spreadsheets/d/1ue2O-q1TQLUL-SqZyTKavl4N12fK3WXmqsIczxs7fKA/edit?usp=sharing)
