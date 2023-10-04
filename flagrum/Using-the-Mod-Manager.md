@@ -53,7 +53,7 @@ If you had already installed Flagrum before restoring your game files, you shoul
 
 1. Go to the "Settings" tab and click the "Regenerate File Index" button.
 
-![Settings Tab](https://github.com/Kizari/Flagrum/assets/25322543/056f441a-ca4e-4ce1-bb05-0e24820dc056)
+![Settings Tab](https://github.com/Kizari/Flagrum/assets/25322543/7f11c4a6-7e56-4c2f-be13-52696eb6f747)
 
 2. Click the "Regenerate Index" button.
 
