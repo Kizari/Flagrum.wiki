@@ -1,6 +1,3 @@
-[日本語でご覧になる場合はこちらをクリックしてください。](MODマネージャーを使用する)  
-&nbsp;
-
 <h3 align="center">WARNING</h3>
 <p align="center">
 <strong>To ensure your mods work correctly, please carefully read at least the <a href="#important-preparation">Important Preparation</a> section of this document.</strong>
