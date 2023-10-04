@@ -76,7 +76,7 @@ For other mods like outfits and weapons, you can subscribe to those through Stea
 
 Mods come in `.fmod` and `.zip` files and can be installed via Flagrum to allow for ease-of-installation, and the ability to turn each mod on/off at will. If your mod comes in a different archive format such as `rar` or `7z`, you will need to extract it and repack it as a `zip` and use the legacy. If your mod is not an archive format, please refer to the original author's instructions for installation, but be aware that Flagrum will not recognize the mod and may conflict with it.
 
-![Installing](https://i.imgur.com/yCO8ypJ.jpg)
+![Installing](https://github.com/Kizari/Flagrum/assets/25322543/64b09f50-b517-497e-993f-c08c34d61cc4)
 
 Flagrum will also do its best to install legacy mods that were created manually by the author. While we've done our best to support as many legacy mods as possible, unfortunately not every mod will be able to be handled automatically. Flagrum will inform you if it is unable to convert your legacy mod, in which case you will need to refer to the original author's instructions if you still wish to use it.
 
