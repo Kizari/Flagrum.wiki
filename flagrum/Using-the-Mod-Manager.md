@@ -94,9 +94,10 @@ Each mod has a checkbox in the corner that shows whether it's active or not. To 
 
 ## Uninstalling Mods
 
-If you no longer have a need to keep the mod on your system, simply click on the mod card to open its details, then hit the `Delete` button at the bottom of the page. The mod will be unapplied from the game and then removed from Flagrum.
+If you no longer have a need to keep the mod on your system, simply right-click on the mod card and hit the `Delete` button at the bottom of the menu that appears. The mod will be unapplied from the game and then removed from Flagrum.
 
-![Delete](https://i.imgur.com/4MrcECS.jpg)
+![Delete](https://github.com/Kizari/Flagrum/assets/25322543/80921fc7-8232-442a-b3d6-7754cb7a4f1f)
+
 <p><br/></p>
 
 ## Installing Incompatible Legacy Mods
