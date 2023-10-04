@@ -87,9 +87,10 @@ Steam Workshop mods do not need to be installed in this way. Simply subscribe to
 
 Flagrum's Mod Manager allows you to turn your mods on and off any time you like so you can fully customise your experience without worrying about creating backups or remembering where you installed certain files.
 
-Each mod has a checkbox in the corner that shows whether it's active or not. To disable a mod, simply uncheck the box. To enable a mod, check the box. You can use the buttons along the top of the screen to switch between displaying Active or Disabled mods.
+To enable or disable a mod, right-click on the mod card and press the respective button at the top of the menu that appears. You can use the buttons along the top of the screen to switch between displaying Active or Disabled mods.
 
-![Enabling/Disabling](https://i.imgur.com/8zD9XLT.jpg)
+![Enabling/Disabling](https://github.com/Kizari/Flagrum/assets/25322543/662626a3-4c8b-4391-9c45-540ceefae7b5)
+
 <p><br/></p>
 
 ## Uninstalling Mods
