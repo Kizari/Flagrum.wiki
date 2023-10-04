@@ -108,6 +108,10 @@ Some mods that were not created with Flagrum may give an incompatibility error w
 
 ## Fixing a Broken Game
 
-If something has gone wrong and your game files have become corrupted, don't panic!
+If your game was working correctly prior to installing Flagrum, and you first installed Flagrum 1.5 or higher, all you need to do is go to the `Settings` tab and press the `Force Reset/Cleanup` button. You should also try this first even if you migrated from a lower version of Flagrum as it's quick and easy and will likely solve your problems. Flagrum will automatically disable all mods and clean up any potentially corrupted files, then you can begin enabling your mods again.
+
+![image](https://github.com/Kizari/Flagrum/assets/25322543/0795a3a0-5743-41da-b2cf-065803db8352)
+
+If something is still wrong, it's likely that your game files are corrupted. This is usually due to altering your game files manually, rare Steam bugs, or rare circumstances in versions of Flagrum prior to 1.5.
 
 All you need to do is follow all the steps under the [Important Preparation](#important-preparation) section to restore the game and Flagrum to the original state. You can then re-enable your mods and pick back up where you left off.
