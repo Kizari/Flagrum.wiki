@@ -7,7 +7,7 @@
 </p>  
 &nbsp;
 
-Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. Flagrum will manage backing up the original files, keeping track of which mods are installed, and enabling/disabling mods at will. Due to the nature of the Mod Manager, Flagrum mods are also much smaller and have fewer conflicts than traditional mods. However, Flagrum can also install most legacy mods as well for those mods that haven't been updated.  
+Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. As of Flagrum 1.5, this is done without even needing to alter the original game files! Due to the nature of the Mod Manager, Flagrum mods are also much smaller and have fewer conflicts than traditional mods. However, Flagrum can also install most legacy mods as well for those mods that haven't been updated.  
 &nbsp;
 
 ![Mod Manager](https://i.imgur.com/ZTyqw7d.jpg)
@@ -32,26 +32,22 @@ Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. 
 
 If you have already modded your files prior to installing Flagrum, it is advised that you restore your game files to the original state. Using Flagrum on top of modded files may have unintended consequences, as the Mod Manager has no way of knowing what the original files were, nor what changes the modders may have made to those files.
 
-The easiest way to restore the original game files is to use Steam's "Verify Integrity of Game Files" functionality. This will not affect your saved games, so it is safe to use at any time. You may also use this method at any time to restore your files if any modding you do breaks your game, so there's no need to be scared of modding your game!  
+The easiest way to restore the original game files is to use Steam's "Verify Integrity of Game Files" functionality. This will not affect your saved games, so it is safe to use at any time.
 &nbsp;
 
 ```
                     You can skip the rest of this section if your game is not already modded.
 ```  
 &nbsp;
-1. If you already have any mods installed in Flagrum, you must first disable them or they will cause problems after verifying the game files as Flagrum will think they are already applied to the game. You can do this by going to the Mod Manager, selecting the "Active Mods" tab, and unchecking the checkbox on any mod cards that appear there. It will say "No active EARC mods to show" when this is done correctly.
-
-![Disable Mods](Images/ModManager/no_active_earcs.jpg)
-
-2. Go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
+1. Go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
 
 ![FF15 Properties](Images/ModManager/steam_properties.jpg)
 
-3. From the window that appears, click the "Local Files" tab and then click "Verify Integrity of Game Files."
+2. From the window that appears, click the "Local Files" tab and then click "Verify Integrity of Game Files."
 
 ![FF15 Verify](Images/ModManager/verify_files.jpg)
 
-This process will take several minutes, and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state.
+This process will take several minutes, and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state. Be aware that this process isn't always 100% perfect due to the way Steam handles the verification. If you have any doubts, you can always perform a full reinstallation of the game.
 
 If you had already installed Flagrum before restoring your game files, you should also re-index your game files to ensure Flagrum has a correct map of the original game files.
 
@@ -63,7 +59,7 @@ If you had already installed Flagrum before restoring your game files, you shoul
 
 ![Regnerate Index](Images/ModManager/regenerate_index.jpg)
 
-3. Wait two minutes or so while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
+3. Wait a moment while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
 &nbsp;
 
 You are now all ready to start using the Mod Manager!
