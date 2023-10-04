@@ -1,9 +1,11 @@
 [Click here to view in English](Using-the-Mod-Manager)  
 &nbsp;
 
-```
+---
+
 このページの情報は、Flagrum 1.5での変更により古いものとなっています。このページが参考にならない場合は、自動翻訳の英語ページをご覧ください。
-```
+
+---
 
 <h3 align="center">警告</h3>
 <p align="center">
