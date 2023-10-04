@@ -10,7 +10,7 @@
 Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. As of Flagrum 1.5, this is done without even needing to alter the original game files! Due to the nature of the Mod Manager, Flagrum mods are also much smaller and have fewer conflicts than traditional mods. However, Flagrum can also install most legacy mods as well for those mods that haven't been updated.  
 &nbsp;
 
-![Mod Manager](https://i.imgur.com/ZTyqw7d.jpg)
+![Mod Manager](https://github.com/Kizari/Flagrum/assets/25322543/a6ac7a37-d3bb-423b-b4f7-1e333b5eaa8e)
 <p align="center"><em>A huge thanks to Rinual for providing feedback and helping test the Mod Manager functionality.</em></p>  
 &nbsp;
 
