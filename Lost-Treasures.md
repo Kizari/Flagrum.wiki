@@ -1,0 +1,27 @@
+# !!! SPOILER ALERT !!!
+**This page contains information about where to obtain all the items in the [Lost Treasures](https://www.curseforge.com/final-fantasy-xv/mods/lost-treasures/comments) mod.  
+If you were wanting to find these on your own through regular gameplay, do not read this page.**  
+&nbsp;
+
+---
+Any items not listed on this page are obtained automatically by enabling the mod.  
+Regalia related items are found in the customisation menus at Cindy.  
+The Twitch Prime Chocobo is located at the Wiz Chocobo Post under the "Customize" menu.
+
+---
+&nbsp;
+
+### 1. Pocket Edition Character Models
+There is a chance to obtain each of these when resting at night if the bros play King's Knight on their phones. You will earn these by simply playing the game and not torturing the bros by staying awake for days on end for xp. Please note that you cannot force the King's Knight cutscenes by resting over and over again, so enjoy the trip for what it is and you'll collect them all in no time.  
+&nbsp;
+
+### 2. Retro Character Models
+These are the new top-tier reward for Justice Monsters Five. **This can only be earnt by playing the machines in Altissia.** You must earn the highest score possible to get them, after which the reward will revert back to being the Wind-up Lord Vexus toy as it was in the unmodded version of the game.  
+&nbsp;
+
+### 3. Summer Outfits
+These are simply purchased from the general store in Galdin Quay for gil.  
+&nbsp;
+
+### 4. Cut AP Adapter and Cut Radiant Gemstone Accessories
+These are obtained in Chapter 14 Hammerhead.
