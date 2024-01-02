@@ -16,12 +16,12 @@ There is a chance to obtain each of these when resting at night if the bros play
 &nbsp;
 
 ### 2. Retro Character Models
-These are the new top-tier reward for Justice Monsters Five. **This can only be earnt by playing the machines in Altissia.** You must earn the highest score possible to get them, after which the reward will revert back to being the Wind-up Lord Vexus toy as it was in the unmodded version of the game.  
+These are the new top-tier reward for Justice Monsters Five. **This can only be earnt by playing the Justice Monsters Five machine in Altissia that costs 10,000 gil per play.** You must earn the highest score possible to get them, after which the reward will revert back to being the Wind-up Lord Vexus toy as it was in the unmodded version of the game.  
 &nbsp;
 
 ### 3. Summer Outfits
-These are simply purchased from the general store in Galdin Quay for gil.  
+These can be purchased from the general store in Galdin Quay for gil.  
 &nbsp;
 
 ### 4. Cut AP Adapter and Cut Radiant Gemstone Accessories
-These are obtained in Chapter 14 Hammerhead.
+These can be purchased from the weapons truck in Chapter 14 Hammerhead for gil.
