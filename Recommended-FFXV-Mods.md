@@ -68,6 +68,6 @@ The mods in this section provide useful utility to people who are creating/testi
 | Name | Link | Why? |
 | --- | --- | --- |
 | Quick Boot Suite | https://www.curseforge.com/final-fantasy-xv/mods/quick-boot | Reduces time between tests |
-| Flying Noctis | https://www.curseforge.com/final-fantasy-xv/mods/rinuals-mod-menu | Includes countless menu options for testing various aspects of the game in a quick and simple manner. |
+| Mod Menu | https://www.curseforge.com/final-fantasy-xv/mods/rinuals-mod-menu | Includes countless menu options for testing various aspects of the game in a quick and simple manner. |
 | Prologue Skip | https://www.curseforge.com/final-fantasy-xv/mods/prologue-skip | Allows for exceptionally fast creation of new games to let you get straight to the mod testing when a new save is needed. |
 | First Time for Everything | https://www.curseforge.com/final-fantasy-xv/mods/prologue-skip | Enables replayability of several cutscenes/events without the creation of a new save. Perfect for testing mods that affect these!. |
