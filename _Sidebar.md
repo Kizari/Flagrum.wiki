@@ -7,8 +7,8 @@
 * [FFXV Tools](FFXV-Tools)  
 * [FFXV Community Game File List](https://docs.google.com/spreadsheets/d/14OUErkRIWGragsoyNqqEqY1msUdhJoKPNx-q2UNK_a8/edit#gid=0)  
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
-* [FFXV Ultimate Map by Impatient Traveler](https://sta.sh/0i9yuw96yo4)  
-* [Forspoken File List by Impatient Traveler](https://docs.google.com/spreadsheets/d/1ue2O-q1TQLUL-SqZyTKavl4N12fK3WXmqsIczxs7fKA/edit?usp=sharing)
+* [FFXV Ultimate Map](https://sta.sh/0i9yuw96yo4)  
+* [Forspoken File List](https://docs.google.com/spreadsheets/d/1RWKp5ldrGq3cBr7Ay7RsVJ5ewaq5SqLMex5me8bZ7PA/edit?usp=sharing)
 &nbsp;
 </details>
 
