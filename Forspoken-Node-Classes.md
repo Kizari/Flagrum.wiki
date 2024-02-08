@@ -42,7 +42,7 @@
     - [Game Sequence Action Add](#game-sequence-action-add)
     - [Game Sequence Action AI](#game-sequence-action-ai)
     - [Game Sequence Action App Content](#game-sequence-action-app-content)
-    - [Game Sequence Action ATtack](#game-sequence-action-attack)
+    - [Game Sequence Action Attack](#game-sequence-action-attack)
     - [Game Sequence Action Camp](#game-sequence-action-camp)
     - [Game Sequence Action Change](#game-sequence-action-change)
     - [Game Sequence Action Check](#game-sequence-action-check)
@@ -646,6 +646,17 @@ Scarlet.Game.SequenceActionNewGamePlus
 Scarlet.Game.SequenceActionNPCChooseDestination  
 Scarlet.Game.SequenceActionNPCPathMove  
 Scarlet.Game.SequenceActionParkourMode  
+Scarlet.Game.SequenceActionPlayerStart  
+Scarlet.Game.SequenceActionPlayerStartNavBuild  
+Scarlet.Game.SequenceActionPlayGoCheckProgress  
+Scarlet.Game.SequenceActionPlayTitleCamera  
+Scarlet.Game.SequenceActionPostTutorialRemoteEvent  
+Scarlet.Game.SequenceActionQTEInputAndUI  
+Scarlet.Game.SequenceActionRecoverParty  
+Scarlet.Game.SequenceActionReregisterBGMSaveInformation  
+Scarlet.Game.SequenceActionSaveTemporaryPartyStatus  
+Scarlet.Game.SequenceActionSearchNearestItem  
+Scarlet.Game.SequenceActionSearchNearestTreasure  
 Scarlet.Game.SequenceActionSkillTreeExtension  
 Scarlet.Game.SequenceActionSpawnCurrentDisasterArea  
 Scarlet.Game.SequenceActionSpawnDisasterForEvent  
@@ -663,7 +674,6 @@ Scarlet.Game.SequenceActionVisibleSkill
 Scarlet.Game.SequenceActionWaitBenchmarkSceneLoad  
 Scarlet.Game.SequenceActionWaitChangingEquipment  
 Scarlet.Game.SequenceActionWaitTitleBGFinished  
-
 ### Game Sequence Action Acquire
 Scarlet.Game.SequenceActionAcquireItem  
 Scarlet.Game.SequenceActionAcquireSkill  
@@ -714,7 +724,7 @@ Scarlet.Game.SequenceActionAppContentCheckInstalled
 Scarlet.Game.SequenceActionAppContentCheckValidInvalid  
 Scarlet.Game.SequenceActionAppContentLoadUnloadPackage  
 Scarlet.Game.SequenceActionAppContentMountUnmount  
-### Game Sequence Action ATtack
+### Game Sequence Action Attack
 Scarlet.Game.SequenceActionAttackCreate  
 Scarlet.Game.SequenceActionAttackDelete  
 Scarlet.Game.SequenceActionAttackReset  
@@ -808,17 +818,6 @@ Scarlet.Game.SequenceActionObserveUseMagic
 Scarlet.Game.SequenceActionPhotoSpot  
 Scarlet.Game.SequenceActionPhotoSpotCheckQuota  
 Scarlet.Game.SequenceActionPhotoSpotGetReward  
-Scarlet.Game.SequenceActionPlayerStart  
-Scarlet.Game.SequenceActionPlayerStartNavBuild  
-Scarlet.Game.SequenceActionPlayGoCheckProgress  
-Scarlet.Game.SequenceActionPlayTitleCamera  
-Scarlet.Game.SequenceActionPostTutorialRemoteEvent  
-Scarlet.Game.SequenceActionQTEInputAndUI  
-Scarlet.Game.SequenceActionRecoverParty  
-Scarlet.Game.SequenceActionReregisterBGMSaveInformation  
-Scarlet.Game.SequenceActionSaveTemporaryPartyStatus  
-Scarlet.Game.SequenceActionSearchNearestItem  
-Scarlet.Game.SequenceActionSearchNearestTreasure  
 ### Game Sequence Action Set
 Scarlet.Game.SequenceActionSetArchiveCount  
 Scarlet.Game.SequenceActionSetArchiveFlag  
