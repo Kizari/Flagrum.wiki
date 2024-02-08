@@ -9,6 +9,7 @@
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
 * [FFXV Ultimate Map](https://sta.sh/0i9yuw96yo4)  
 * [Forspoken File List](https://docs.google.com/spreadsheets/d/1RWKp5ldrGq3cBr7Ay7RsVJ5ewaq5SqLMex5me8bZ7PA/edit?usp=sharing)
+* [Forspoken Node Classes](Forspoken-Node-Classes) 
 &nbsp;
 </details>
 
