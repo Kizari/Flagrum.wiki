@@ -36,19 +36,23 @@
 <details open>
     <summary><strong>Gameplay Mods</strong></summary><br/>
 
+&nbsp;&nbsp;&nbsp;**Visual Scripting**
+* [Part 1: Introduction to Visual Scripting](Introduction-to-Visual-Scripting)
+* [Part 2: Anatomy of a Sequence](Anatomy-of-a-Sequence)
+* [Part 3: Removing Existing Behaviour](Removing-Existing-Behaviour)
+* [Part 4: Adding New Behaviour](Adding-New-Behaviour)
+
 &nbsp;&nbsp;&nbsp;**Script Editing** 
 * [Introduction to Script Editing](Script-Editing)
 * [Finding Keywords in all Scripts](Search-Scripts)
-* [Adding Loose Files and References](Adding-Loose-Files-and-References) 
-&nbsp;
+* [Adding Loose Files and References](Adding-Loose-Files-and-References)
 
 &nbsp;&nbsp;&nbsp;**Preliminary Level Editing** 
 * [Creating Game Objects from Existing Ones](Introduction-to-Adding-Objects)
 * [Texture Replacements](Texture-Injections)
-&nbsp;
 
 &nbsp;&nbsp;&nbsp;**Miscellaneous**
-* [Importing custom music](Importing-Music)
+* [Importing custom music](Importing-Music)  
 &nbsp;
 </details>
 
