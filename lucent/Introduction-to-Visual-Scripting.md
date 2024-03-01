@@ -1,7 +1,7 @@
 This guide is a series that is intended to teach the user fundamentals of visual scripting for FFXV using [Lucent](https://www.patreon.com/posts/visual-scripting-91823536).
 
 > [!WARNING]
-> It is highly recommended that you read this guide in order to get a full understanding of how to prepare Lucent for modding and how the node graphs work.
+> It is highly recommended that you read this guide in the order it is presented to get a full understanding of how to prepare Lucent for modding and how the node graphs work.
 
 ## Requirements
 
