@@ -1,16 +1,13 @@
-[日本語でご覧になる場合はこちらをクリックしてください。](MODマネージャーを使用する)  
-&nbsp;
-
 <h3 align="center">WARNING</h3>
 <p align="center">
 <strong>To ensure your mods work correctly, please carefully read at least the <a href="#important-preparation">Important Preparation</a> section of this document.</strong>
 </p>  
 &nbsp;
 
-Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. Flagrum will manage backing up the original files, keeping track of which mods are installed, and enabling/disabling mods at will. Due to the nature of the Mod Manager, Flagrum mods are also much smaller and have fewer conflicts than traditional mods. However, Flagrum can also install most legacy mods as well for those mods that haven't been updated.  
+Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. As of Flagrum 1.5, this is done without even needing to alter the original game files! Due to the nature of the Mod Manager, Flagrum mods are also much smaller and have fewer conflicts than traditional mods. However, Flagrum can also install most legacy mods as well for those mods that haven't been updated.  
 &nbsp;
 
-![Mod Manager](https://i.imgur.com/ZTyqw7d.jpg)
+![Mod Manager](https://github.com/Kizari/Flagrum/assets/25322543/a6ac7a37-d3bb-423b-b4f7-1e333b5eaa8e)
 <p align="center"><em>A huge thanks to Rinual for providing feedback and helping test the Mod Manager functionality.</em></p>  
 &nbsp;
 
@@ -32,38 +29,34 @@ Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. 
 
 If you have already modded your files prior to installing Flagrum, it is advised that you restore your game files to the original state. Using Flagrum on top of modded files may have unintended consequences, as the Mod Manager has no way of knowing what the original files were, nor what changes the modders may have made to those files.
 
-The easiest way to restore the original game files is to use Steam's "Verify Integrity of Game Files" functionality. This will not affect your saved games, so it is safe to use at any time. You may also use this method at any time to restore your files if any modding you do breaks your game, so there's no need to be scared of modding your game!  
+The easiest way to restore the original game files is to use Steam's "Verify Integrity of Game Files" functionality. This will not affect your saved games, so it is safe to use at any time.
 &nbsp;
 
 ```
                     You can skip the rest of this section if your game is not already modded.
 ```  
 &nbsp;
-1. If you already have any mods installed in Flagrum, you must first disable them or they will cause problems after verifying the game files as Flagrum will think they are already applied to the game. You can do this by going to the Mod Manager, selecting the "Active Mods" tab, and unchecking the checkbox on any mod cards that appear there. It will say "No active EARC mods to show" when this is done correctly.
-
-![Disable Mods](Images/ModManager/no_active_earcs.jpg)
-
-2. Go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
+1. Go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
 
 ![FF15 Properties](Images/ModManager/steam_properties.jpg)
 
-3. From the window that appears, click the "Local Files" tab and then click "Verify Integrity of Game Files."
+2. From the window that appears, click the "Local Files" tab and then click "Verify Integrity of Game Files."
 
 ![FF15 Verify](Images/ModManager/verify_files.jpg)
 
-This process will take several minutes, and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state.
+This process will take several minutes, and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state. Be aware that this process isn't always 100% perfect due to the way Steam handles the verification. If you have any doubts, you can always perform a full reinstallation of the game.
 
 If you had already installed Flagrum before restoring your game files, you should also re-index your game files to ensure Flagrum has a correct map of the original game files.
 
 1. Go to the "Settings" tab and click the "Regenerate File Index" button.
 
-![Settings Tab](https://user-images.githubusercontent.com/25322543/234147861-c67219a0-d175-44bd-ad0a-060e774ca7c3.png)
+![Settings Tab](https://github.com/Kizari/Flagrum/assets/25322543/7f11c4a6-7e56-4c2f-be13-52696eb6f747)
 
 2. Click the "Regenerate Index" button.
 
 ![Regnerate Index](Images/ModManager/regenerate_index.jpg)
 
-3. Wait two minutes or so while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
+3. Wait a moment while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
 &nbsp;
 
 You are now all ready to start using the Mod Manager!
@@ -80,7 +73,7 @@ For other mods like outfits and weapons, you can subscribe to those through Stea
 
 Mods come in `.fmod` and `.zip` files and can be installed via Flagrum to allow for ease-of-installation, and the ability to turn each mod on/off at will. If your mod comes in a different archive format such as `rar` or `7z`, you will need to extract it and repack it as a `zip` and use the legacy. If your mod is not an archive format, please refer to the original author's instructions for installation, but be aware that Flagrum will not recognize the mod and may conflict with it.
 
-![Installing](https://i.imgur.com/yCO8ypJ.jpg)
+![Installing](https://github.com/Kizari/Flagrum/assets/25322543/64b09f50-b517-497e-993f-c08c34d61cc4)
 
 Flagrum will also do its best to install legacy mods that were created manually by the author. While we've done our best to support as many legacy mods as possible, unfortunately not every mod will be able to be handled automatically. Flagrum will inform you if it is unable to convert your legacy mod, in which case you will need to refer to the original author's instructions if you still wish to use it.
 
@@ -91,16 +84,18 @@ Steam Workshop mods do not need to be installed in this way. Simply subscribe to
 
 Flagrum's Mod Manager allows you to turn your mods on and off any time you like so you can fully customise your experience without worrying about creating backups or remembering where you installed certain files.
 
-Each mod has a checkbox in the corner that shows whether it's active or not. To disable a mod, simply uncheck the box. To enable a mod, check the box. You can use the buttons along the top of the screen to switch between displaying Active or Disabled mods.
+To enable or disable a mod, right-click on the mod card and press the respective button at the top of the menu that appears. You can use the buttons along the top of the screen to switch between displaying Active or Disabled mods.
 
-![Enabling/Disabling](https://i.imgur.com/8zD9XLT.jpg)
+![Enabling/Disabling](https://github.com/Kizari/Flagrum/assets/25322543/662626a3-4c8b-4391-9c45-540ceefae7b5)
+
 <p><br/></p>
 
 ## Uninstalling Mods
 
-If you no longer have a need to keep the mod on your system, simply click on the mod card to open its details, then hit the `Delete` button at the bottom of the page. The mod will be unapplied from the game and then removed from Flagrum.
+If you no longer have a need to keep the mod on your system, simply right-click on the mod card and hit the `Delete` button at the bottom of the menu that appears. The mod will be unapplied from the game and then removed from Flagrum.
 
-![Delete](https://i.imgur.com/4MrcECS.jpg)
+![Delete](https://github.com/Kizari/Flagrum/assets/25322543/80921fc7-8232-442a-b3d6-7754cb7a4f1f)
+
 <p><br/></p>
 
 ## Installing Incompatible Legacy Mods
@@ -110,6 +105,10 @@ Some mods that were not created with Flagrum may give an incompatibility error w
 
 ## Fixing a Broken Game
 
-If something has gone wrong and your game files have become corrupted, don't panic!
+If your game was working correctly prior to installing Flagrum, and you first installed Flagrum 1.5 or higher, all you need to do is go to the `Settings` tab and press the `Force Reset/Cleanup` button. You should also try this first even if you migrated from a lower version of Flagrum as it's quick and easy and will likely solve your problems. Flagrum will automatically disable all mods and clean up any potentially corrupted files, then you can begin enabling your mods again.
+
+![image](https://github.com/Kizari/Flagrum/assets/25322543/0795a3a0-5743-41da-b2cf-065803db8352)
+
+If something is still wrong, it's likely that your game files are corrupted. This is usually due to altering your game files manually, rare Steam bugs, or rare circumstances in versions of Flagrum prior to 1.5.
 
 All you need to do is follow all the steps under the [Important Preparation](#important-preparation) section to restore the game and Flagrum to the original state. You can then re-enable your mods and pick back up where you left off.

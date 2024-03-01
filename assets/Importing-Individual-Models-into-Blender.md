@@ -19,7 +19,7 @@ You will need a full installation of Final Fantasy XV, Blender 3.0+, Flagrum, an
 
 6. Now we will export the model, textures, and materials. Navigate to `data://characters/nh/nh00/model_010` and right-click on `nh00_010.gmdl.gfxbin`. Select `Export with Dependencies`.
 
-7. Select the texture format of your choice, we will use PNG for this example. Check `Include high resolution textures` to ensure the highest quality textures are exported. You do not need to check `Include shared textures`, although you may do so if you wish to do anything with them. These are files that are generally not used for mods, such as dirt textures, magic damage textures, etc. Click `Export`.
+7. Select the texture format of your choice, we will use PNG for this example. Check `Include high resolution textures` to ensure the highest quality textures are exported. You do not usually need to check `Include shared textures`, although you may need to do so if any of the model's textures exist in a `common` folder, such as when exporting props from a `common` folder. If your model appears to be missing textures when you finish importing it, try again with `Include shared textures` checked. In most cases, the shared textures are files that are generally not used for mods, such as dirt textures, magic damage textures, etc, hence the recommendation to leave this unchecked unless running into issues. Now that you have the configuration set, click `Export`.
 
 8. In the same folder you saved the armature, create a new folder. For this example, name it `model_010`. Open this new folder and hit `Save`. You will now have everything exported and ready to be imported into Blender.  
 &nbsp;

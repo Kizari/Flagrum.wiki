@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is no longer being maintained, but is being kept for posterity.
+
 <details open>
 <summary><h2>Version 1.4.9 (2023-04-28)</h2></summary>
 

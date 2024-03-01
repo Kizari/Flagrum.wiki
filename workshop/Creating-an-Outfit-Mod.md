@@ -20,7 +20,7 @@ This guide will cover the *entire* process of creating an outfit mod from start-
 You will need:
 
 * Full Installation of Final Fantasy XV
-* [Blender 2.93+ (latest version recommended)](https://www.blender.org/)
+* Blender 3.0 (later versions may work but many are known to have issues)
 * [Flagrum](https://github.com/Kizari/Flagrum/releases/latest)
 * [Flagrum Blender Add-on](https://github.com/Kizari/Flagrum-Blender/releases/latest)
 
@@ -158,18 +158,20 @@ Simply go to `File > Export > Flagrum (.fmd)` and save this wherever you like.
 
 The final step is to create the mod itself.
 
-1. Launch Flagrum, which will open to the `Mod Library` tab by default.
+1. Launch Flagrum, which will open to the `Mod Manager` tab by default.
 
-2. Click the `New Mod` card.
+2. Switch to the `Workshop Mods` tab on the left-hand menu.
 
-3. Leave the `TYPE` as Outfit, and change the `TARGET` to `Noctis`
+3. Click the `New Mod` card.
 
-4. Select the FMD file you exported in the previous section.
+4. Leave the `TYPE` as Outfit, and change the `TARGET` to `Noctis`
 
-5. Fill out the form to your liking.
+5. Select the FMD file you exported in the previous section.
 
-6. Optionally, select a preview image (`Change Image` button) if you don't want to use the default.
+6. Fill out the form to your liking.
 
-7. Click `Save` at the top of the screen.
+7. Optionally, select a preview image (`Change Image` button) if you don't want to use the default.
+
+8. Click `Save` at the top of the screen.
 
 The mod is now created and automatically applied to the game. You will find it in the gear menu for Noctis next time you launch the game.

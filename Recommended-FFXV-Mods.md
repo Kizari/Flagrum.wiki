@@ -19,8 +19,10 @@ The mods in this section enhance the game experience without changing how it fee
 | Name | Link | Why? |
 | --- | --- | --- |
 | Remove Photo Contest from Galdin Quay | https://www.curseforge.com/final-fantasy-xv/mods/photo-contest-removal | The photo contest ended many years ago and breaks immersion |
-| Quick Boot Suite | https://www.curseforge.com/final-fantasy-xv/mods/quick-boot | Quicker to get in game, also great for modders |
+| DLC Unlocker | https://www.curseforge.com/final-fantasy-xv/mods/lost-treasures | Many lost treasures exist within the game files just sitting on your computer unused. This mod unlocks these, giving you full access to all of it! |
 | Longer Chocobo Rentals | https://www.curseforge.com/final-fantasy-xv/mods/chocorental | 7 day limit is over too quickly |
+| NVIDIA Ansel Unlocker| https://www.curseforge.com/final-fantasy-xv/mods/nvidia-ansel-unlocker | By default, Ansel can't be activated during cutscenes, dialogues, and other parts of the game. This handy mod allows photographers to explore a new world by removing this limitation. |
+| Photo Limit Increase | https://www.curseforge.com/final-fantasy-xv/mods/increase-photo-limit | The game has a very low limit of only 200 photos before the player can't take any more. This mod increases this limit to a generous 9999 so you can save all the photos you like. |
 
 &nbsp;
 
@@ -59,13 +61,13 @@ The mods in this section add extra controller prompt options.
 
 &nbsp;
 
-## Modding
+## Modding Resources
 
 The mods in this section provide useful utility to people who are creating/testing mods.
 
 | Name | Link | Why? |
 | --- | --- | --- |
 | Quick Boot Suite | https://www.curseforge.com/final-fantasy-xv/mods/quick-boot | Reduces time between tests |
-| Flying Noctis | https://www.curseforge.com/final-fantasy-xv/mods/god-mode-flying | Makes getting around extremely easy |
-| Vertex Colour Triggers | https://www.curseforge.com/final-fantasy-xv/mods/vertex-color-triggers | Easy way to test character effects on outfit mods |
-| Unlocked Guest Characters | https://www.curseforge.com/final-fantasy-xv/mods/guest-characters | Useful for testing mods that affect guest characters |
+| Mod Menu | https://www.curseforge.com/final-fantasy-xv/mods/rinuals-mod-menu | Includes countless menu options for testing various aspects of the game in a quick and simple manner. |
+| Prologue Skip | https://www.curseforge.com/final-fantasy-xv/mods/prologue-skip | Allows for exceptionally fast creation of new games to let you get straight to the mod testing when a new save is needed. |
+| First Time for Everything | https://www.curseforge.com/final-fantasy-xv/mods/prologue-skip | Enables replayability of several cutscenes/events without the creation of a new save. Perfect for testing mods that affect these!. |

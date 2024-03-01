@@ -1,6 +1,12 @@
 [Click here to view in English](Using-the-Mod-Manager)  
 &nbsp;
 
+---
+
+このページの情報は、Flagrum 1.5での変更により古いものとなっています。このページが参考にならない場合は、自動翻訳の英語ページをご覧ください。
+
+---
+
 <h3 align="center">警告</h3>
 <p align="center">
 <strong>本書の<a href="#重要な準備">重要な準備</a>の項をよく読んで、MODが期待通りに動作することを確認してください。</strong>
