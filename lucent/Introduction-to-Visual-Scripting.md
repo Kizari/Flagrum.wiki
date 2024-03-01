@@ -15,14 +15,14 @@ These requirements apply to all guides in this section. You will need:
 
 FFXV scripts that affect gameplay events are called "sequences." They are very similar to the likes of Unreal Engine Blueprints or Unity Visual Scripts in that they are a series of nodes connected together to form the sequence of events the game needs to perform. Visual Scripting in terms of FFXV refers to using Lucent's visual interface to modify these sequences without the need to alter the code manually.
 
-![Sequence](images/sequence.png)
+![Sequence](lucent/images/sequence.png)
 
 Above is an example of a basic sequence from the game loaded inside Lucent to illustrate what a sequence looks like.  
 &nbsp;
 
 ## Preparation
 
-The first thing you should do is use Flagrum to export all script files from the game. This will give Lucent all the files it needs to be able to read the sequences and create mods from them. They are also very useful for being able to search for keywords in all scripts in the game at once if you're unable to locate the files you want to work on from their name alone. [This guide](https://github.com/Kizari/Flagrum/wiki/Search-Scripts) here covers how to do both.  
+The first thing you should do is use Flagrum to export all script files from the game. This will give Lucent all the files it needs to be able to read the sequences and create mods from them. They are also very useful for being able to search for keywords in all scripts in the game at once if you're unable to locate the files you want to work on from their name alone. [This guide](Search-Scripts) here covers how to do both.  
 &nbsp;
 
 ## Additional Resources
