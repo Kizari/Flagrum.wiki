@@ -14,11 +14,11 @@ data/level/world/area_leide/map_galdin/location/map_le_gq_a_location.xml
 
 Upon importing this script into a Lucent project, you'll get a list in the "hierarchy" panel to work with. The very obvious name `trigger_photo_contest` is the one we need to work with, so that is expanded, revealing a sequence container named `info_photo_contest`. Double-clicking this sequence container opens it in the sequence editor.
 
-![Edit Photo Contest](images/edit_photo_contest.png)
+![Edit Photo Contest](lucent/images/edit_photo_contest.png)
 
 It's not super obvious what's going on here at a glance. Unfortunately the layout of the scripts was not preserved when the game was shipped, so Lucent uses an algorithm to lay the node graph out the best it can with the information it has. While this does work very well and saves countless hours, it's not quite perfect. Sometimes it can help to move things around a little to make it easier to read. I personally like to try and separate each control flow out into groups to make it easier to follow, and to rearrange nodes to get as few connections crossing as possible. You can hold shift and drag the mouse to box-select multiple nodes at once to make this process easier. This step is entirely optional, and there's no need to get to perfect with it. However, it can be worth doing as Lucent will remember the position of the nodes after you save your project.
 
-![Rearranged](images/rearranged.png)
+![Rearranged](lucent/images/rearranged.png)
 
 Here it is rearranged.  
 &nbsp;
@@ -33,14 +33,14 @@ Finally, the `Out` pin on the `Set Game Flag(f)` node connects to the `Open` pin
 
 While it may be tempting to now clean up the game flag nodes, I avoided doing so as I'm unsure if that flag is used elsewhere in the game which may be unknowingly affected by further changes to this behaviour. If you do decide to modify the behaviour of scripts more heavily, it would be very advisable to test thoroughly across multiple parts of the game to ensure you haven't introduced any bugs.
 
-![Final Result](images/remove_popup_final.png)
+![Final Result](lucent/images/remove_popup_final.png)
 
 The final graph looks like the above.  
 &nbsp;
 
 ## Exporting the Mod
 
-The final step to making this mod playable is to export it from Lucent to the FMOD format for use with Flagrum. Simply select `File > Export as Mod` from the top menu, and save the file anywhere you like. This mod can now be [installed with Flagrum](https://github.com/Kizari/Flagrum/wiki/Using-the-Mod-Manager#installing-mods) as you would any other mod. You can further alter the mod inside Flagrum if you wish, but this example doesn't require any supporting files so it is fine to now run the game and test it as soon as it is installed and activated within Flagrum.  
+The final step to making this mod playable is to export it from Lucent to the FMOD format for use with Flagrum. Simply select `File > Export as Mod` from the top menu, and save the file anywhere you like. This mod can now be [installed with Flagrum](Using-the-Mod-Manager#installing-mods) as you would any other mod. You can further alter the mod inside Flagrum if you wish, but this example doesn't require any supporting files so it is fine to now run the game and test it as soon as it is installed and activated within Flagrum.  
 &nbsp;
 
 ## Conclusion
@@ -50,5 +50,5 @@ While this is a very simple example, you now have a rough understanding of how t
 
 ---
 
-[< Previous: Anatomy of a Visual Script](#Anatomy-of-a-Visual-Script)  
-[> Next: Adding New Behaviour](#Adding-New-Behaviour)
+[< Previous: Anatomy of a Visual Script](Anatomy-of-a-Visual-Script)  
+[> Next: Adding New Behaviour](Adding-New-Behaviour)
