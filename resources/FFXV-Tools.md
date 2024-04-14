@@ -10,9 +10,6 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **Flagrum Blender Add-on:** https://github.com/Kizari/Flagrum-Blender/releases/latest  
 <sub>A complement to Flagrum that enables certain file types to be imported/exported to/from Blender.</sub>
 
-**Cindy Text Editor:** https://forum.xentax.com/viewtopic.php?f=32&t=19254  
-<sub>Used for altering any of the text that appears in-game.</sub>
-
 **FFXV Ansel Block Remover:** http://www.skacikpl.pl/projects#FFXVABR  
 <sub>Allows NVIDIA Ansel to be activated in places it normally can't be.</sub>
 
@@ -30,6 +27,9 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **XMB Tool** https://github.com/Xeeynamo/ffxv  
 <sub>Older tooling for working with aspects of the FFXV Demos</sub>
+
+~~**Cindy Text Editor:** https://forum.xentax.com/viewtopic.php?f=32&t=19254~~  
+<sub>No longer available due to XentaX being closed down. Was used for altering any of the text that appears in-game.</sub>
 </details>
 
 
