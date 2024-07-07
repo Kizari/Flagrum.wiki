@@ -91,7 +91,3 @@ CEDEC 2015
 * Procedural Photograph Generation from Actual Gameplay
   * [Video](https://dl.acm.org/doi/10.1145/3084363.3085078) 
   * [PDF abstract](https://drive.google.com/file/d/1tPruhIfAzBYaXmU5sVlz-4zQleDB6K7J/view?usp=sharing)
-# Documentation Archive
-Contains all documentation we currently have whether taken offline or not. 
-* [File List](https://mega.nz/file/zjZG1QIQ#TBipARhVBxIuakJyJRUqPUOA9FpkL9JNmTIbv25u6Ug) (if a file is not hyperlinked, it does not appear on the web list above)
-* [Download the Archive](https://mega.nz/folder/23ADmJYS#Zm5EYIYoJTRIE7Infx8PBw)
