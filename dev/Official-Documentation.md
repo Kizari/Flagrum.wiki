@@ -91,3 +91,5 @@ CEDEC 2015
 * Procedural Photograph Generation from Actual Gameplay
   * [Video](https://dl.acm.org/doi/10.1145/3084363.3085078) 
   * [PDF abstract](https://drive.google.com/file/d/1tPruhIfAzBYaXmU5sVlz-4zQleDB6K7J/view?usp=sharing)
+## Backup Archive
+Our backup on cloud storage was deleted, probably due to inactivity. Should you need a copy of anything, contact katekittaly@gmail.com
