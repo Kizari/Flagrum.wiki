@@ -17,7 +17,7 @@ Flagrum now supports automatic .btex conversions for almost all image formats, a
 
 This guide will make use of Flagrum's `Environment Exporter` to help you easily find various textures. Review the guide <a href="https://github.com/Kizari/Flagrum/wiki/Environment-Exporter">Importing Environments into Blender</a> for tips utilizing this tool. 
 
-**NOTE: To replace character and prop textures, use the <a href="https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0">FFXV Game File List by Elisa</a> and skip to [Step 4](#in-game-location). The file list also includes a section for finding particular environments and notable elements contained within.**
+**NOTE: To replace character and prop textures, use the <a href="https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0">FFXV Community Game File List</a> and skip to [Step 4](#in-game-location). The file list also includes a section for finding particular environments and notable elements contained within.**
 <p><br></p>
 
 ## Finding a Texture
