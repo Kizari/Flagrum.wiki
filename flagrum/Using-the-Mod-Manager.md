@@ -26,7 +26,7 @@ Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. 
 <p><br/></p>
 
 ## Important Preparation
-Flagrum works by patching the game files at runtime. Because of this, Flagrum will not work on any version of FFXV except the latest Steam version of the game. To clarify, it will not work if you have altered the game's .exe, either by using the Avatara Patch mod on Nexus, Special K, pirated game copies, Debug version of the game, or use any other .DLL / game injectable at the same time. 
+Flagrum works by patching the game files at runtime. Because of this, Flagrum will not work on any version of FFXV except the latest Steam version of the game. To clarify, Flagrum will likely not work if you have altered the game's .exe, either by using the Avatara Patch mod on Nexus, Special K, pirated game copies, Debug version of the game, or use any other .DLL / patch / game injectable at the same time. 
 
 If you have already modded your files prior to installing Flagrum, it is advised to delete the game installation fully. Remove the folder that ffxv_s.exe is in, and all folders around it, to make sure that no programs are interfering with Flagrum. At a minimum, you should restore your game files to the original state. Using Flagrum on top of modded files may have unintended consequences, as the Mod Manager has no way of knowing what the original files were, nor what changes the modders may have made to those files.
 
