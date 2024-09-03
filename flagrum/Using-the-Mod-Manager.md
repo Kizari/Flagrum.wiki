@@ -26,10 +26,11 @@ Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. 
 <p><br/></p>
 
 ## Important Preparation
+Flagrum works by patching the game files at runtime. Because of this, Flagrum will not work on any version of FFXV except the latest Steam version of the game. To clarify, it will not work if you have altered the game's .exe, either by using the Avatara Patch mod on Nexus, Special K, pirated game copies, Debug version of the game, or use any other .DLL / game injectable at the same time. 
 
-If you have already modded your files prior to installing Flagrum, it is advised that you restore your game files to the original state. Using Flagrum on top of modded files may have unintended consequences, as the Mod Manager has no way of knowing what the original files were, nor what changes the modders may have made to those files.
+If you have already modded your files prior to installing Flagrum, it is advised to delete the game installation fully. Remove the folder that ffxv_s.exe is in, and all folders around it, to make sure that no programs are interfering with Flagrum. At a minimum, you should restore your game files to the original state. Using Flagrum on top of modded files may have unintended consequences, as the Mod Manager has no way of knowing what the original files were, nor what changes the modders may have made to those files.
 
-The easiest way to restore the original game files is to use Steam's "Verify Integrity of Game Files" functionality. This will not affect your saved games, so it is safe to use at any time.
+The quickest way to restore the original game files is to use Steam's "Verify Integrity of Game Files" functionality. This will not affect your saved games, so it is safe to use at any time, however, if you still have issues, we recommend fully deleting your FFXV game folder. 
 &nbsp;
 
 ```
@@ -44,7 +45,7 @@ The easiest way to restore the original game files is to use Steam's "Verify Int
 
 ![FF15 Verify](Images/ModManager/verify_files.jpg)
 
-This process will take several minutes, and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state. Be aware that this process isn't always 100% perfect due to the way Steam handles the verification. If you have any doubts, you can always perform a full reinstallation of the game.
+This process will take several minutes and may take longer on slower internet connections. It will complete automatically, so once it is done, your files are back to their original state. Be aware that this process isn't always 100% perfect due to the way Steam handles the verification. If you have any doubts, you can always perform a full reinstallation of the game.
 
 If you had already installed Flagrum before restoring your game files, you should also re-index your game files to ensure Flagrum has a correct map of the original game files.
 
