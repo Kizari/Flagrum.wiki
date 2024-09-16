@@ -20,7 +20,7 @@ Though not required to fully understand, it is recommended you at least read [In
 
 This guide will also make use of Flagrum's `Environment Exporter` both to help you find base level scripts that reference a model you may want to add, and for finding position information while placing your object. Review the guide [Importing Environments into Blender](Environment-Exporter)  for tips utilizing this tool. 
 
-**NOTE: For help finding certain models and props, use the <a href="https://docs.google.com/spreadsheets/d/1V6658j_cD8xtDaJGpmyrhsrBbO0DPQ9Y7WTDULvvZBc/edit#gid=0">FFXV Game File List by Elisa</a>. The file list also includes a section for finding particular environments and notable elements contained within.**
+**NOTE: For help finding certain models and props, use the <a href="https://docs.google.com/spreadsheets/d/14OUErkRIWGragsoyNqqEqY1msUdhJoKPNx-q2UNK_a8/edit?gid=0#gid=0">FFXV Game File List</a>. The file list also includes a section for finding particular environments and notable elements contained within.**
 <p><br></p>
 
 ## Finding a Model
