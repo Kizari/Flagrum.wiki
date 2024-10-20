@@ -39,7 +39,7 @@ Vertex colours are RGB values associated with a particular vertex on a model. Th
     </thead>
     <tbody>
         <tr>
-            <td><img src="https://camo.githubusercontent.com/015b44af494efe46d877ab97dfd410c7315245173e76e224a9618a503d4bdc18/68747470733a2f2f692e696d6775722e636f6d2f707142457961572e6a7067"/></td>
+            <td><img src="https://github.com/user-attachments/assets/3a9a1375-9ed4-4e9f-a406-79a169da7bd5"/></td>
             <td>
                 This layer is split into three channels which each control a different effect. These are:
                 <ul>
@@ -50,7 +50,7 @@ Vertex colours are RGB values associated with a particular vertex on a model. Th
             </td>
         </tr>
         <tr>
-            <td><img src="https://camo.githubusercontent.com/53a8dc81ae43d4a9fd9cb988d8971625dcc649cc0f6d654748e6af4585222dd1/68747470733a2f2f692e696d6775722e636f6d2f684e32653458552e6a7067"/></td>
+            <td><img src="https://github.com/user-attachments/assets/52d610ff-90f0-470e-a3c2-5fe1405618b2"/></td>
             <td>
                 This layer is responsible for blood and bruising. Each channel masks a separate texture,
                 and the textures are different for clothing than they are for skin.
@@ -58,7 +58,7 @@ Vertex colours are RGB values associated with a particular vertex on a model. Th
             </td>
         </tr>
         <tr>
-            <td><img src="https://camo.githubusercontent.com/b0a6edb32290ac35cf7a200e8df2383c2e4319a4744ad30b0ed21b04bae8956e/68747470733a2f2f692e696d6775722e636f6d2f70464b31354c332e6a7067"/></td>
+            <td><img src="https://github.com/user-attachments/assets/53c12f98-c7c2-4113-b380-cad04b10c85c"/></td>
             <td>
                 This layer contains baked Ambient Occlusion (AO) information for jackets. The reason this is
                 separate to the AO texture is so that the shadows can be removed when the jacket is removed.
