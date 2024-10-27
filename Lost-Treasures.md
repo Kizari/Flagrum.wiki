@@ -37,3 +37,7 @@ These are the new top-tier reward for Justice Monsters Five. **This can only be 
 
 ### 4. Cut AP Adapter and Cut Radiant Gemstone Accessories
 These can be purchased from the weapons truck in Chapter 14 Hammerhead for gil.
+
+### 5. Otherworldly Garb
+Rewarded for completing Scraps of Mystery & X Marks the spot. If you have already completed these quests, you will obtain and change into the outfit on your first load into Lucis, along with some dialogue explaining why. 
+The intended hint were the maps found on the world map have been changed with Etro & Fabula Nova Crystallis images. However, the lackluster reward for this quest has always been a goal to fix. 
