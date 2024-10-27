@@ -37,6 +37,7 @@ These are the new top-tier reward for Justice Monsters Five. **This can only be 
 
 ### 4. Cut AP Adapter and Cut Radiant Gemstone Accessories
 These can be purchased from the weapons truck in Chapter 14 Hammerhead for gil.
+
 &nbsp;
 
 ### 5. Otherworldly Garb
