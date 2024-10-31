@@ -86,6 +86,7 @@
 * [Useful GitHub Repositories](Useful-GitHub-Repositories)  
 * [List of Known FixIDs](https://docs.google.com/spreadsheets/d/1ld6OhkpuSgV5XqIYW1EVKND9ZyvN4g5XW4_h4V_dmSU/edit?usp=sharing)  
 * [Save File Dump by Xeeynamo](https://pastebin.com/uvbnB9n6)  
+* [Game & Documentation Archive](https://archive.thedatadungeon.com/final_fantasy_xv_2016.html)  
 &nbsp;
 </details>
 
