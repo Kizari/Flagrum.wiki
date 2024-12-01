@@ -10,11 +10,8 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **Flagrum Blender Add-on:** https://github.com/Kizari/Flagrum-Blender/releases/latest  
 <sub>A complement to Flagrum that enables certain file types to be imported/exported to/from Blender.</sub>
 
-**FFXV Ansel Block Remover:** http://www.skacikpl.pl/projects#FFXVABR  
-<sub>Allows NVIDIA Ansel to be activated in places it normally can't be.</sub>
-
-**Narod's FFXV Screenshot Grabber:** https://github.com/NarodGaming/ffxv-screenshot-grabber  
-<sub>Used for pulling snapshots out of your save files so they can be used elsewhere.</sub>
+**EbonySnapsManager:** https://github.com/Surihix/EbonySnapsManager  
+<sub>Manage the snapshot image files present in the game's photo storage menu.</sub>
 
 **AudioMog** https://github.com/Yoraiz0r/AudioMog/releases/latest  
 <sub>Used to unpack, repack, and edit the game's audio files.</sub>
@@ -28,8 +25,8 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 **XMB Tool** https://github.com/Xeeynamo/ffxv  
 <sub>Older tooling for working with aspects of the FFXV Demos</sub>
 
-~~**Cindy Text Editor:** https://forum.xentax.com/viewtopic.php?f=32&t=19254~~  
-<sub>No longer available due to XentaX being closed down. Was used for altering any of the text that appears in-game.</sub>
+**Cindy Text Editor:** https://www.balamb.pl/123-technical/final-fantasy-xv/847-cindy-text-editor-final-fantasy-xv  
+<sub>Used for altering any of the text that appears in-game. [Direct Download Link](http://www.balamb.pl/down/Cindy_FFXV_Text_Editor_v1.1.zip)</sub>
 </details>
 
 
@@ -120,6 +117,12 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **Hammerhead EARC Archive:** https://forum.xentax.com/viewtopic.php?f=10&t=17795  
 <sub>Succeeded by Scout, and later Flagrum.</sub>
+
+**FFXV Ansel Block Remover:** http://www.skacikpl.pl/projects#FFXVABR  
+<sub>Succeeded by a hook mod without needing to edit the exe [here.](https://www.curseforge.com/final-fantasy-xv/mods/nvidia-ansel-unlocker) Allowed NVIDIA Ansel to be activated in places it normally can't be.</sub>
+
+**Narod's FFXV Screenshot Grabber:** https://github.com/NarodGaming/ffxv-screenshot-grabber  
+<sub>Succeeded by Surihix's EbonySnapsManager which offers significantly more functionality.</sub>
 
 **Prompty Snapshot Extractor:**	http://www.skacikpl.pl/projects#PROMPTY  
 <sub>Succeeded by Narod's FFXV Screenshot Grabber which offers more functionality.</sub>
