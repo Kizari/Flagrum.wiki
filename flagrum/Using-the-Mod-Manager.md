@@ -37,7 +37,7 @@ The quickest way to restore the original game files is to use Steam's "Verify In
                     You can skip the rest of this section if your game is not already modded.
 ```  
 &nbsp;
-1. Go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
+1. If you are wanting to first try and simply validate your game files instead of the full reinstallation, go to your Steam Library and right-click FINAL FANTASY XV WINDOWS EDITION—then click "Properties..."
 
 ![FF15 Properties](Images/ModManager/steam_properties.jpg)
 
@@ -49,15 +49,17 @@ This process will take several minutes and may take longer on slower internet co
 
 If you had already installed Flagrum before restoring your game files, you should also re-index your game files to ensure Flagrum has a correct map of the original game files.
 
-1. Go to the "Settings" tab and click the "Regenerate File Index" button.
+1. Go to the "Settings" tab and click the "Force Reset/Cleanup" button.
+
+2. Go to the "Settings" tab and click the "Regenerate File Index" button.
 
 ![Settings Tab](https://github.com/Kizari/Flagrum/assets/25322543/7f11c4a6-7e56-4c2f-be13-52696eb6f747)
 
-2. Click the "Regenerate Index" button.
+3. Click the "Regenerate Index" button.
 
 ![Regnerate Index](Images/ModManager/regenerate_index.jpg)
 
-3. Wait a moment while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
+4. Wait a moment while the process completes. If the process has not completed after a while, switch to another tab on the left-menu as the UI may not have updated correctly.  
 &nbsp;
 
 You are now all ready to start using the Mod Manager!
