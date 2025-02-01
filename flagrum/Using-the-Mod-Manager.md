@@ -17,6 +17,7 @@ Flagrum's Mod Manager can effortlessly install mods in just a couple of clicks. 
 ## Table of Contents
 
 * [Important Preparation](#important-preparation)
+* [Running the Game](#running-the-game)
 * [Getting Mods](#getting-mods)
 * [Installing Mods](#installing-mods)
 * [Turning Mods On/Off](#turning-mods-onoff)
@@ -63,6 +64,31 @@ If you had already installed Flagrum before restoring your game files, you shoul
 &nbsp;
 
 You are now all ready to start using the Mod Manager!
+<p><br/></p>
+
+## Running the Game  
+
+As of Flagrum 1.5.17, mods now require launching the game through the Flagrum interface. A **Launch Game** button is available in the upper-right corner, which ensures that modded files are properly applied during boot. This change improves compatibility across different systems and expands the range of files that can be modded with Flagrum.  
+&nbsp; 
+![image](https://github.com/user-attachments/assets/43ada85b-e73f-47aa-b25f-add10850109f)
+
+&nbsp;  
+
+If you prefer to launch the game through Steam, you can manually apply the necessary launch options. To do this, go to **Flagrum Settings**, copy the **Launch Options** personalized for your system, then follow these steps:  
+&nbsp;  
+
+![image](https://github.com/user-attachments/assets/2980885a-e1ea-43f6-9aeb-e6db204d75c7)
+&nbsp; 
+
+1. Right-click on **FINAL FANTASY XV WINDOWS EDITION** in your Steam library.  
+2. Select **Properties**.  
+3. Under the **General** tab, paste the copied text into the **Launch Options** box. 
+&nbsp;  
+![image](https://github.com/user-attachments/assets/a3d04704-4fbb-4a6a-9d15-76455fd40868)
+
+&nbsp;  
+
+This will allow you to launch the game from Steam while ensuring that Flagrum mods are applied correctly.  
 <p><br/></p>
 
 ## Getting Mods
