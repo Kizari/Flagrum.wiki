@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide will cover the *entire* process of creating a weapon mod from start-to-finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like gun mechanic mods. Because of this, it is highly recommended that you choose a simple weapon without any loose parts like chains, chord, or fabric. For the purpose of this guide we will cover porting Lightning’s Blazefire Saber, as a one handed sword. 
+This guide will cover the *entire* process of creating a weapon mod from start-to-finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like gun mechanic mods. Because of this, it is highly recommended that you choose a simple weapon without any loose parts like chains, cords, or fabric. For the purpose of this guide, we will cover porting Lightning’s Blazefire Saber as a one-handed sword. 
 
 ![Imgur](https://i.imgur.com/KbcBg7g.png)
 
