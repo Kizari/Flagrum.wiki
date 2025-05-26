@@ -1,6 +1,6 @@
 ## Introduction
 
-This guide will cover the *entire* process of creating a weapon mod from start-to-finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like gun mechanic mods. Because of this, it is highly recommended that you choose a simple weapon without any loose parts like chains, cords, or fabric. For the purpose of this guide, we will cover porting Lightning’s Blazefire Saber as a one-handed sword. 
+This guide will cover the *entire* process of creating a weapon mod from start to finish. Since this is an introductory guide, it is tailored towards beginners and will not cover more advanced aspects like gun mechanic mods. Because of this, it is highly recommended that you choose a simple weapon without any loose parts like chains, cords, or fabric. For this guide, we will cover porting Lightning’s Blazefire Saber as a one-handed sword. 
 
 ![Imgur](https://i.imgur.com/KbcBg7g.png)
 
@@ -27,9 +27,9 @@ Once you have all the necessary tools installed, proceed to the next step.
 
 ## Importing the Models
 
-First we must import the desired models into Blender so we can modify them.
+First, we must import the desired models into Blender so we can modify them.
 
-For this project we are going to need two models.
+For this project, we are going to need two models.
 
 1. A weapon we want added to the game.
 2. A sample weapon to get size and position information from.
@@ -38,26 +38,26 @@ For this project we are going to need two models.
 
 Start by importing both models into Blender.
 
-If you are unsure on how to get models out of the game files and into Blender, refer to [this guide](Importing-Individual-Models-into-Blender).
+If you are unsure of how to get models out of the game files and into Blender, refer to [this guide](Importing-Individual-Models-into-Blender).
 
 ![Imgur](https://i.imgur.com/6JHFm4U.png)
 
 
 ## Fitting the Weapon
 
-Next we need to adjust the weapon to fit on a standard sword.
+Next, we need to adjust the weapon to fit on a standard sword.
 
-Hotkeys `S` & `R` will scale and rotate the model. The goal is to get tip and base of the model as lined up as possible. A good measure for these models is that the grips are in the same position with similar width, while also noting which way the blade faces.
+Hotkeys `S` & `R` will scale and rotate the model. The goal is to get the tip and base of the model as lined up as possible. A good measure for these models is that the grips are in the same position with similar width, while also noting which way the blade faces.
 
 ![Imgur](https://i.imgur.com/w6KUiGF.png)
 
 ## Rigging the Weapon
 
-Since the ported weapon and the Engine Blade have different armatures, we need to copy the rigging (vertex weights) from the Engine Blade to the Blazefire Saber so that it will animate correctly when used. For most weapons, including this, the only vertex group is C_Body, which should have 1.0 weight (red) across the entire mesh. 
+Since the ported weapon and the Engine Blade have different armatures, we need to copy the rigging (vertex weights) from the Engine Blade to the Blazefire Saber so that it will animate correctly when used. For most weapons, including this, the only vertex group is C_Body, which should have a 1.0 weight (red) across the entire mesh. 
 
 ![Imgur](https://i.imgur.com/IfTkgRY.png)
 
-To make sure none of weapon's original rigging interferes with the new mod, we need to do some cleanup. Go to the `Modifier Properties` tab, click the dropdown arrow to the right of the Armature Modifier, and click `Apply`.
+To make sure none of the weapon's original rigging interferes with the new mod, we need to do some cleanup. Go to the `Modifier Properties` tab, click the dropdown arrow to the right of the Armature Modifier, and click `Apply`.
 
 ![Imgur](https://i.imgur.com/yrgHm6Y.png)
 
@@ -69,11 +69,11 @@ Now to reparent the sword, first select the Blazefire Saber mesh, then hold `Ctr
 
 ![Imgur](https://i.imgur.com/MvLJusq.png)
 
-Finally, select the Blazefire Saber mesh. Change from `Object Mode` to `Edit Mode` from the dropdown in the top left. Select all the vertices of the Blazefire Saber if they were not atomically by hitting `A`. Return to the `Object Data Properties` tab, click the `+` next to the `Vertex Groups`. Rename the new `Group` to `C_Body`. Adjust the weight slider under the list to 1.0, and finally select `Assign`
+Finally, select the Blazefire Saber mesh. Change from `Object Mode` to `Edit Mode` from the dropdown in the top left. Select all the vertices of the Blazefire Saber, if they were not selected automatically, by hitting `A`. Return to the `Object Data Properties` tab, click the `+` next to the `Vertex Groups`. Rename the new `Group` to `C_Body`. Adjust the weight slider under the list to 1.0, and finally select `Assign`
 
 ![Imgur](https://i.imgur.com/MXjAEBn.jpeg) 
 
-You can double check this by changing `Edit Mode` to `Weight Paint`. The Blazefire Saber should have turned from Blue to Red, and you should now see `C_Body` listed as the only `Vertex Group`.
+You can double-check this by changing `Edit Mode` to `Weight Paint`. The Blazefire Saber should have turned from Blue to Red, and you should now see `C_Body` listed as the only `Vertex Group`.
 
 ![Imgur](https://i.imgur.com/oCqlnA4.jpg)
 
@@ -81,7 +81,7 @@ With the weights and positioning done, the sample sword mesh is no longer needed
 
 ## Assigning Flagrum Materials
 
-Next we need to assign the Flagrum Materials that will be used to apply textures and shaders to the mod once it is put into the game.
+Next, we need to assign the Flagrum Materials that will be used to apply textures and shaders to the mod once it is put into the game.
 
 Select the weapon, then navigate to the `Material Properties` tab. Under the `Flagrum` heading, change the `Material` to `Basic Material`. For other weapons, the material should be selected based on what is most appropriate for the selected mesh. For example, a mesh that has glass would use `Glass Material`.
 
@@ -91,7 +91,7 @@ Flagrum sets sensible defaults for all of the material values, so we only need t
 
 ![Imgur](https://i.imgur.com/HzMn28G.jpg) 
 
-For help identifying texture types refer to [this guide](Materials-Tutorial).
+For help identifying texture types, refer to [this guide](Materials-Tutorial).
 
 ## Exporting the Model
 
