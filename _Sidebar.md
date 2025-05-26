@@ -7,7 +7,7 @@
 * [FFXV Tools](FFXV-Tools)  
 * [FFXV Community Game File List](https://docs.google.com/spreadsheets/d/14OUErkRIWGragsoyNqqEqY1msUdhJoKPNx-q2UNK_a8/edit#gid=0)  
 * [FFXV Save Repository](https://steamcommunity.com/sharedfiles/filedetails/?id=2163938508)  
-* [FFXV Save File Structure](FFXV-Save-File-Structure) - [Complete Template](https://github.com/Rinual/FFXVTemplates/blob/main/Windows/FFXV_gameplay0_save.bt)
+* [FFXV Save File Structure](FFXV-Save-File-Structure) - [Complete Template](https://github.com/Kizari/FFXVTemplates/blob/main/Windows/Saves/gameplay0.save.bt)
 * [FFXV Ultimate Map](https://sta.sh/0i9yuw96yo4) - [v2](https://www.easyzoom.com/imageaccess/62bd11af994347ddbd7dd2fbf255b76a) - [Interactive](https://www.gamerguides.com/final-fantasy-xv/maps)    
 * [Forspoken File List](https://docs.google.com/spreadsheets/d/1RWKp5ldrGq3cBr7Ay7RsVJ5ewaq5SqLMex5me8bZ7PA/edit?usp=sharing)
 * [Forspoken Node Classes](Forspoken-Node-Classes) 
