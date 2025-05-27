@@ -1,6 +1,6 @@
 ## Ebony Snaps Manager
 
-Ebony Snaps Manager is a tool integrated into Flagrum, designed to help players manage FFXV snapshots within Final Fantasy XV. This guide will cover how to use its features to view, save, add, and replace snapshots used by the game.
+Ebony Snaps Manager is a tool by Surihix integrated into Flagrum, designed to help players manage FFXV snapshots within Final Fantasy XV. This guide will cover how to use its features to view, save, add, and replace snapshots used by the game.
 
 ![Imgur](https://i.imgur.com/Ve41L2Y.jpeg)
 
@@ -151,7 +151,7 @@ Before making any changes to snapshots or save files, backing up your existing f
   - Though the program's focus is snapshot files, it also writes data to:
     - The **snapshotlink.sl file** - Links snapshots to saves.
     - The **gameplay0.save file** - Stores records of every photo you take and information about each photo.
-  - While changes are quick and stable, unexpected issues such as program crashes, power outages, or unforeseen mods that create conflicts with our knowledge of saves could affect save integrity. The tool should account for those rare cases, but we still suggest backing up to be safe.
+  - While changes are quick and stable, unexpected issues such as program crashes, power outages, or unforeseen mods that create a conflict with our knowledge of saves could affect save integrity. The tool should account for those rare cases, but we still suggest backing up to be safe.
   
 - **What to Back Up?**  
   - Before using **New Snap** or **Remove Blank Snaps**, copy both:
@@ -160,7 +160,8 @@ Before making any changes to snapshots or save files, backing up your existing f
 
 This precaution ensures that if anything **unexpected** happens, you can restore your previous snapshot and save without losing progress.
 
-Replacing snapshots will also overwrite the snapshot file you are replacing, make sure you only replace images you either don't care about, or that you have already saved and are alright replacing.
+Replacing snapshots will also overwrite the snapshot file you are replacing. Make sure you only replace images you either don't care about, or that you have already saved and are alright replacing.
 
+Tool and original code by Surihix can be found [here](https://github.com/Surihix/EbonySnapsManager)
 
 
