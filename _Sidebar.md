@@ -10,8 +10,6 @@
 * [FFXV Save File Structure](FFXV-Save-File-Structure) - [Template](https://github.com/Kizari/FFXVTemplates/blob/main/Windows/Saves/gameplay0.save.bt)
 * [FFXV Ultimate Map](https://sta.sh/0i9yuw96yo4) - [v2](https://www.easyzoom.com/imageaccess/62bd11af994347ddbd7dd2fbf255b76a) - [Interactive](https://www.gamerguides.com/final-fantasy-xv/maps)    
 * [Forspoken File List](https://docs.google.com/spreadsheets/d/1RWKp5ldrGq3cBr7Ay7RsVJ5ewaq5SqLMex5me8bZ7PA/edit?usp=sharing)
-* [Forspoken Node Classes](Forspoken-Node-Classes) 
-&nbsp;
 </details>
 
 <details open>
@@ -84,10 +82,11 @@
 * [Binary Templates](https://github.com/Kizari/FFXVTemplates)  
 * [Official Engine Documentation](Official-Documentation)  
 * [Useful GitHub Repositories](Useful-GitHub-Repositories)  
-* [List of Known FixIDs](https://docs.google.com/spreadsheets/d/1ld6OhkpuSgV5XqIYW1EVKND9ZyvN4g5XW4_h4V_dmSU/edit?usp=sharing)  
+* [List of Known FFXV FixIDs](https://docs.google.com/spreadsheets/d/1ld6OhkpuSgV5XqIYW1EVKND9ZyvN4g5XW4_h4V_dmSU/edit?usp=sharing)  
 * [Save File Dump by Xeeynamo](https://pastebin.com/uvbnB9n6)  
 * [Game & Documentation Archive](https://archive.thedatadungeon.com/final_fantasy_xv_2016.html)  
-&nbsp;
+* [Forspoken Node Classes](Forspoken-Node-Classes) 
+* [Forspoken FIXIDs](https://docs.google.com/spreadsheets/d/1P7OsJLbdct76RN8PU5vNwRcbh9qjyLrTufp5Mu3gIZI/edit?usp=sharing)
 </details>
 
 <details>
