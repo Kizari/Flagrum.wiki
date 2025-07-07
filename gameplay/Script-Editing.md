@@ -346,7 +346,7 @@ Above is the final XML for the flying armiger node. You can see the reference co
   <pinName_ type="string">CloseMenu</pinName_>
   <connections_>
     <reference objectIndex="56" reference="True" relativePath="in_" object="entities_.Ctrl.nodes_.[0].nodes_.[74]" />
-    <reference objectIndex="4" reference="True" relativePath="in_" object="entities_.Ctrl.nodes_.[0].nodes_.[76]" />
+    <reference objectIndex="61" reference="True" relativePath="in_" object="entities_.Ctrl.nodes_.[0].nodes_.[76]" />
   </connections_>
   <isBrowsable_ type="bool">True</isBrowsable_>
   <delayType_ value="1" type="enum">DT_TIME</delayType_>
