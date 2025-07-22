@@ -135,7 +135,7 @@ Advanced Editing:
 - **Save & Snapshot Storage Locations:**  
   - Regular Steam users typically find their photos and saves both in:   
   `C:\Users\[USERNAME]\Documents\My Games\FINAL FANTASY XV\Steam\[STEAM_USER_ID]\`
-  - Steam;s Cloud Save users will find a second folder for saves in:  
+  - Steam's Cloud Save users will find a second folder for saves in:  
     `C:\Steam Library\userdata\179242008\637650\remote\gameplay\`
     - Steam Cloud keeps a local copy of saves, but will only read from the cloud save location while Cloud Save is enabled.  
     - You will likely need to edit save files in this location instead of your documents folder (*next to your snapshots*), or disable Cloud Save.   
