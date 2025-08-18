@@ -29,9 +29,14 @@ that makes running Flagrum on Linux possible!**
 
 While there are multiple ways to get Flagrum working on Linux, this page only covers how to install
 Flagrum via Lutris, as it's a simple GUI method for running Windows executables in the same Proton
-prefix as FFXV.  
-&nbsp;
+prefix as FFXV.
 
+> [!TIP]  
+> For further insights or troubleshooting information, refer to
+> [the issue](https://github.com/Kizari/Flagrum/issues/118#issuecomment-2972766584) that prompted
+> the creation of this guide.
+
+&nbsp;
 
 ## Installing Lutris
 
