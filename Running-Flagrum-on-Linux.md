@@ -1,0 +1,166 @@
+**Huge thanks to [Sp3ci3s8472](https://github.com/Sp3ci3s8472) for a large chunk of the information in this guide
+that makes running Flagrum on Linux possible!**  
+&nbsp;
+
+
+> [!WARNING]  
+> Flagrum is a Windows application, and as such, it requires compatibility layers like WINE or Proton and may not behave
+> correctly on Linux. It may also behave differently between different distros and WINE/Proton versions, so use at your
+> own risk. While you are welcome to post issues on this repository if you encounter them, be aware that support for
+> Linux will be limited for the aforementioned reasons.
+
+&nbsp;
+
+## Table of Contents
+
+* [Overview](#overview)
+* [Installing Lutris](#installing-lutris)
+* [Installing FFXV](#installing-ffxv)
+* [Installing Windows software via Lutris](#installing-windows-software-via-lutris)
+* [Installing Flagrum](#installing-flagrum)
+* [Installing WebView2](#installing-webview2)
+* [Configuring Flagrum](#configuring-flagrum)
+* [Launching Modded FFXV](#launching-modded-ffxv)
+
+&nbsp;
+
+
+## Overview
+
+While there are multiple ways to get Flagrum working on Linux, this page only covers how to install
+Flagrum via Lutris, as it's a simple GUI method for running Windows executables in the same Proton
+prefix as FFXV.  
+&nbsp;
+
+
+## Installing Lutris
+
+You can [download Lutris here](https://lutris.net/downloads). Follow the instructions for your distro, 
+or prefer the Flatpak for an easier installation.  
+&nbsp;
+
+
+## Installing FFXV
+
+Install FFXV via Steam, and run it at least once to generate the `binmod.list` file that is required by Flagrum later.
+
+> [!WARNING]  
+> FFXV will not generate the `binmod.list` file until a certain point in its startup process. It is safest to at least
+> let the game reach the main game menu before closing it back down.
+
+If you have already installed and launched FFXV prior to now, you may skip this step.  
+&nbsp;
+
+
+## Installing Windows software via Lutris
+
+This section explains how to install software using a Windows executable (`.exe`) into the FFXV Proton prefix.
+
+1. Launch Lutris
+2. Click the `+` button in the top-left to "add a game to Lutris"
+3. Choose "add locally installed game" from the list
+4. In the game info tab, give it a name that you will recognise as an installer
+5. Select "Wine" from the "Runner" dropdown
+6. Switch to the "Game options" tab
+7. Under the "Executable" field, select the installer `.exe` file
+8. Under the "Wine prefix" field, select the FFXV Proton prefix. By default, this will be somewhere like
+   `~/.steam/steam/steamapps/compatdata/637650/pfx`, note that `637650` is FFXV as this is its Steam app ID
+9. **Do not alter the runner options or system options, 
+   as you do not want to overwrite the options Steam has set for the prefix**
+10. Click "Save" in the top-right
+
+> [!TIP]  
+> If your Proton prefix isn't in the location outlined above, 
+> it may be at `~/.local/share/Steam/steamapps/compatdata/637650/pfx` instead.
+
+The installer should now have an entry in the "Wine" tab of Lutris. You can launch this entry to run the installer, 
+then once it has completed, you may remove the entry to avoid accidentally running it again.  
+&nbsp;
+
+
+## Installing Flagrum
+
+[Download Flagrum](https://github.com/Kizari/Flagrum/releases/latest) from the releases page. 
+Run `Setup.exe` via Lutris, again using the steps from above.
+Flagrum should automatically run after the installation completes. 
+
+> [!CAUTION]  
+> Flagrum will likely crash at this point. This is expected on Linux! Keep reading as this will be resolved.
+
+Remove the `setup.exe` entry from the Lutris library to avoid running it again, as this will wipe your mods.
+
+Set up a new entry in Lutris following the same steps again, but this time, point it to `Flagrum.exe`,
+which can be found within the Proton prefix at
+`.../pfx/drive_c/users/steamuser/<YOUR_USER_NAME>/AppData/Local/Flagrum/current/Flagrum.exe`.
+You can now launch Flagrum from this Lutris entry whenever you wish to use it.
+
+You may also right-click this entry from Lutris and select "create a desktop shortcut" 
+if you wish to launch Flagrum without needing to first launch Lutris. 
+You can then pin this to your taskbar as you would any other Linux application if desired.  
+&nbsp;
+
+
+## Installing WebView2
+
+Flagrum relies on Edge WebView2 to run. It will have attempted to install this automatically during the setup above,
+but this fails on Linux. WebView2 version `92.0.902.73` is known to work best with Linux. Download the x64 `.cab` file
+from the [WebView2 Runtime Archive](https://github.com/westinyang/WebView2RuntimeArchive/releases/tag/92.0.902.73).
+Extract the `.cab` file somewhere, then copy all the contents of this folder. Find the WebView2 folder in the Proton
+prefix for FFXV, this should be somewhere like
+`.../pfx/drive_c/Program Files (x86)/Microsoft/EdgeWebView/Application/<VERSION_NUMBER>`. Open this folder. It should
+contain something like an `EBWebView` folder with nothing else. Delete this folder, then paste in the contents you
+copied before.  
+&nbsp;
+
+
+## Configuring Flagrum
+
+At this point, you can launch Flagrum using Lutris or the shortcut you created, and it should work as expected.
+
+Once Flagrum has launched, you should be on a configuration page that won't let you proceed until it is set up.
+You will need to provide the executable path, which you can do by clicking the browse button next to it.
+This will be located in your Steam directory from earlier, 
+for example `~/.steam/steam/steamapps/common/FINAL FANTASY XV/ffxv_s.exe`.
+
+> [!TIP]  
+> If you can't see hidden folders such as `.steam` or `.local` when browsing for the executable path, you can try
+> either `Ctrl+H` or `Alt+.` to reveal them. If this does not work on your distro, go to the folder where the hidden
+> folder is (such as `/home/<YOUR_USER_NAME>`) and type the name of the hidden folder (such as `.steam`) into the
+> file name box, then hit enter. This should put you inside the folder, so you can continue navigating from there.
+
+The `binmod.list` path should already be populated automatically, but if it is not, you can navigate to it manually
+within the Proton prefix and select it from there.  
+&nbsp;
+
+
+## Launching Modded FFXV
+
+You may launch FFXV using the play button in the Mod Manager tab within Flagrum now to play modded.
+
+**However, you may prefer to launch the game through Steam for big picture mode or Steam Deck!**
+
+Go to your Steam Library, then right-click the FFXV entry and select "properties."
+In the "general" tab, enter the following into the "launch options" field:
+
+```bash
+eval $(echo $(echo "%command%" | sed -r "s/proton waitforexitandrun .*/proton waitforexitandrun/") "<PROTON_PREFIX_PATH>/drive_c/users/<YOUR_USER_NAME>/AppData/Local/Flagrum/current/Flagrum.exe" --launch)
+```
+
+Make sure you replace `<PROTON_PREFIX_PATH>` with the absolute path to your FFXV Proton prefix, and `<YOUR_USER_NAME>`
+with the username from your Linux install. For example:
+
+```bash
+eval $(echo $(echo "%command%" | sed -r "s/proton waitforexitandrun .*/proton waitforexitandrun/") "/home/Kizari/.steam/steam/steamapps/compatdata/637650/pfx/drive_c/users/Kizari/AppData/Local/Flagrum/current/Flagrum.exe" --launch)
+```
+
+What this command does:
+
+* `$(echo "%command%" | sed -r "s/proton waitforexitandrun .*/proton waitforexitandrun/")` takes the command Steam
+  normally uses to launch FFXV, and removes the path to FFXV from it by matching on the text before it
+* `$(echo $(...) "<FLAGRUM_PATH>" --launch)` appends the Flagrum path with the `--launch` options, so that Steam will
+  launch FFXV through Flagrum to ensure it is played modded
+* `eval $(...)` tells Steam that everything else is a bash command so that it is executed instead of being interpreted
+  as a string literal
+
+Close the properties window. From now on, whenever you launch FFXV from Steam, it will launch modded. To undo this,
+simply remove the command from the launch options.
