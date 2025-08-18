@@ -135,9 +135,29 @@ within the Proton prefix and select it from there.
 
 ## Launching Modded FFXV
 
-You may launch FFXV using the play button in the Mod Manager tab within Flagrum now to play modded.
+You may now launch FFXV using the play button in the Mod Manager tab within Flagrum now to play modded.
 
-**However, you may prefer to launch the game through Steam for big picture mode or Steam Deck!**
+However, you can also launch directly through Steam or Lutris!
+
+### Lutris
+
+This method is simpler, and more convenient if you Lutris anyway.
+
+1. Right-click the Flagrum entry in Lutris you created earlier and select `Duplicate`
+2. Give it a new name, such as "Final Fantasy XV"
+3. Right-click the duplicate entry and select `Configure`
+4. Under the "game options" tab, add `--launch` to the `Arguments` field then hit `Save`
+5. Optionally create a desktop shortcut from this new entry
+
+This will now launch modded FFXV directly without needing to open Flagrum first.
+
+> [!WARNING]  
+> Steam will still need to be active in the background to play this way, as FFXV itself relies
+> on Steam's services and will provide an error message if not available.
+
+### Steam
+
+This method is preferable for Big Picture Mode and Steam Deck.
 
 Go to your Steam Library, then right-click the FFXV entry and select "properties."
 In the "general" tab, enter the following into the "launch options" field:
@@ -163,4 +183,15 @@ What this command does:
   as a string literal
 
 Close the properties window. From now on, whenever you launch FFXV from Steam, it will launch modded. To undo this,
-simply remove the command from the launch options.
+simply remove the command from the launch options.  
+&nbsp;
+
+> [!WARNING]  
+> If Flagrum spits out a crash message when launching the game through Steam instead of launching the game,
+> you may need to configure the game path directly through Steam. Alter the launch options as above, but omit
+> the `--launch` text from the command. Launch FFXV from Steam, and Flagrum will open instead.
+> If you are experiencing this issue, you should be forced to the configuration page automatically.
+> The executable path may begin with something like `S:\<YOUR_USER_NAME>\`,
+> when Steam expects `Z:\home\<YOUR_USER_NAME>\`. To fix this, simply select the FFXV executable path again as
+> outlined in the previous steps, and it should change to the expected form.
+> Finally, close Flagrum and add the `--launch` flag back to the Steam launch options. It should now work as expected.
