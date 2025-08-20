@@ -3,13 +3,19 @@ that makes running Flagrum on Linux possible!**
 &nbsp;
 
 
-> [!WARNING]  
-> Flagrum is a Windows application, and as such, it requires compatibility layers like WINE or Proton and may not behave
-> correctly on Linux. It may also behave differently between different distros and WINE/Proton versions, so use at your
-> own risk. While you are welcome to post issues on this repository if you encounter them, be aware that support for
-> Linux will be limited for the aforementioned reasons.
+> [!CAUTION]  
+> **READ THIS OR YOU MAY LOSE YOUR MODS AND MOD PROJECTS!**
+>
+> Flagrum uses software to update automatically that does not work properly on Linux.  
+> When an update is available, Flagrum will get stuck trying to update infinitely.  
+> **You must manually preserve your data before reinstalling from the new version
+> otherwise it will be deleted!**
+>
+> See the [Handling Software Updates](#handling-software-updates) section for
+> instructions on how to do this correctly.
 
 &nbsp;
+
 
 ## Table of Contents
 
@@ -21,11 +27,19 @@ that makes running Flagrum on Linux possible!**
 * [Installing WebView2](#installing-webview2)
 * [Configuring Flagrum](#configuring-flagrum)
 * [Launching Modded FFXV](#launching-modded-ffxv)
+* [Handling Software Updates](#handling-software-updates)
+* [Known Issues](#known-issues)
 
 &nbsp;
 
 
 ## Overview
+
+> [!WARNING]  
+> Flagrum is a Windows application, and as such, it requires compatibility layers like WINE or Proton and may not behave
+> correctly on Linux. It may also behave differently between different distros and WINE/Proton versions, so use at your
+> own risk. While you are welcome to post issues on this repository if you encounter them, be aware that support for
+> Linux will be limited for the aforementioned reasons.
 
 While there are multiple ways to get Flagrum working on Linux, this page only covers how to install
 Flagrum via Lutris, as it's a simple GUI method for running Windows executables in the same Proton
@@ -200,3 +214,36 @@ simply remove the command from the launch options.
 > when Steam expects `Z:\home\<YOUR_USER_NAME>\`. To fix this, simply select the FFXV executable path again as
 > outlined in the previous steps, and it should change to the expected form.
 > Finally, close Flagrum and add the `--launch` flag back to the Steam launch options. It should now work as expected.
+
+&nbsp;
+
+
+## Handling Software Updates
+
+The updater software Flagrum uses to automatically update when a new version is available appears to not work on Linux with Proton. It will get stuck in an endless loop. You will need to close it down (`Stop` button in Lutris works) and then take the following steps to safely update so as not to lose your mods and projects.
+
+1. Navigate to local application data for your FFXV Proton prefix at `<PROTON_PREFIX>/drive_c/users/<YOUR_USER_NAME>/AppData/Local`
+2. Rename the `Flagrum` folder to something like `Flagrum_Backup`
+3. Download `Setup.exe` for the [new Flagrum release](https://github.com/Kizari/releases/latest)
+4. Install Flagrum from the setup file as explained earlier in this guide
+5. Make sure Flagrum is closed before proceeding
+6. Copy your important data from the `Flagrum_Backup` folder to the new `Flagrum` folder created by the installer, following the table below
+
+| Item | Type | Action |
+| --- | --- | --- |
+| earc | Directory | Delete the new one, replace with the backup one. |
+| profiles | Directory | Delete the new one, replace with the backup one. |
+| configuration.fcg | File | Replace with the backup one, **do not start Flagrum again until this is present!** |
+
+> [!CAUTION]  
+> Directly after some updates, Flagrum may alter your data to make it compatible with the new version. It does this by checking your configuration file to see which data migrations have and haven't been applied, as well as which version of Flagrum you last used. Make sure you have restored your configuration file before starting Flagrum again so that it can do this correctly. **Make sure you verify that the new version works and all your expected data is present within Flagrum before deleting the backup folder!**
+
+&nbsp;
+
+## Known Issues
+
+This list is by no means exhaustive, these are just issues I have either encountered myself, or heard of from other users. If a workaround is known, it will be included as well.
+
+* The UI will feel horribly unresponsive and have visual artefacts on some systems, likely due to WebView2 running poorly on Linux. One user reported that using Proton-Experimental to run Flagrum made WebView2 behave better
+* The model viewer in the Asset Explorer crashes when previewing model files
+* The `Copy` button next to the Steam launch settings in the Flagrum settings tab will crash Flagrum, but these launch settings are irrelevant anyway and the ones earlier in this guide need to be used instead
