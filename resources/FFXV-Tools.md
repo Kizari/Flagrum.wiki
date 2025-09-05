@@ -63,6 +63,9 @@ A lot of them are freeware, but some require the purchase of a license or a subs
 
 **Foobar Plugin:** https://www.foobar2000.org/components/view/foo_gep  
 <sub>Enables Foobar2000 to play the SAB format the game uses.</sub>
+
+**Foobar + Plugin (Pre-compiled by Surihia):** https://drive.google.com/file/d/17CnzblOFzt-TSQSH5EiSEc-AUDyy5_pj/view?usp=sharing  
+<sub>Ready to launch, reads .mab and .sab game audio files. Point Foobar to exported game audio folder, works on multi-tracks.</sub>
 </details>
 
 
