@@ -50,6 +50,8 @@ prefix as FFXV.
 > [the issue](https://github.com/Kizari/Flagrum/issues/118#issuecomment-2972766584) that prompted
 > the creation of this guide.
 
+Youtube guide for installation with Proton GE workaround (skip WebView2) https://youtu.be/-NfKY7DQrzs
+
 &nbsp;
 
 ## Installing Lutris
