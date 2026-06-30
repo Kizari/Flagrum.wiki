@@ -88,7 +88,7 @@
 * [Save File Dump by Xeeynamo](https://pastebin.com/uvbnB9n6)  
 * [Game & Documentation Archive](https://archive.thedatadungeon.com/final_fantasy_xv_2016.html)  
 * [Forspoken Node Classes](Forspoken-Node-Classes) 
-* [Forspoken FIXIDs](https://docs.google.com/spreadsheets/d/1P7OsJLbdct76RN8PU5vNwRcbh9qjyLrTufp5Mu3gIZI/edit?usp=sharing)
+* [Forspoken Script FIXIDs](https://docs.google.com/spreadsheets/d/1P7OsJLbdct76RN8PU5vNwRcbh9qjyLrTufp5Mu3gIZI/edit?usp=sharing) - [ParamID2s Fixids](https://drive.google.com/file/d/1fUzQ_QKZqv6n-P0KOKZtz648jEZx4Q7T/view?usp=sharing)
 </details>
 
 <details>
