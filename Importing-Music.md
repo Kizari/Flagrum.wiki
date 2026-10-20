@@ -9,7 +9,7 @@
 This guide will walk you through the steps required for importing your own custom music (.mab file) along with proper looping into Final Fantasy XV Windows Edition. before proceeding to the next section, make sure to download and install the tools that are listed under the _**Required tools**_ sub section.
 
 ### **Required tools**
-* [AudioMog](https://github.com/Yoraiz0r/AudioMog/releases) - download the latest version's _**Release**_.zip file from this page
+* [AudioMog](https://github.com/Yoraiz0r/AudioMog/releases/tag/v2021.06.05.02) - download this specific version's _**Release**_.zip file from this page
 * [Audacity](https://www.audacityteam.org/download/)
 * [Wavosaur](https://www.wavosaur.com/download.php)
 * [010 Hex editor](https://www.sweetscape.com/010editor/) - Optional
